@@ -5,7 +5,7 @@ var router = express.Router();
 
 // 接続情報を設定
 const { MongoClient } = require("mongodb");
-const uri = "mongodb+srv://2401100028dk_db_user:kByJ2qWUy0YmJWTc@cluster0.7bwxmnk.mongodb.net/";
+const uri = "*****";
 const client = new MongoClient(uri);
 
 router.get('/', async (req, res) => {
